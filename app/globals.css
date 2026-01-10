@@ -8,8 +8,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +22,221 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', sans-serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Arched Profile Image - Rounded Arch Style */
+.arched-frame {
+  border-radius: 200px 200px 200px 200px / 220px 220px 180px 180px;
+  overflow: hidden;
+  border: 3px solid #333;
+  outline: 3px solid #333;
+  outline-offset: 8px;
+  background: #fff;
+}
+
+@media (min-width: 640px) {
+  .arched-frame {
+    border: 3px solid #333;
+    outline: 3px solid #333;
+    outline-offset: 10px;
+  }
+}
+
+@media (min-width: 768px) {
+  .arched-frame {
+    border: 4px solid #333;
+    outline: 4px solid #333;
+    outline-offset: 12px;
+  }
+}
+
+/* Phone Mockup - Cleaner Design */
+.phone-mockup {
+  position: relative;
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 9 / 19.5;
+  background: linear-gradient(145deg, #1a1a1a 0%, #000000 100%);
+  border-radius: 40px;
+  padding: 14px;
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1),
+    inset 0 2px 4px rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .phone-mockup {
+    max-width: 280px;
+    border-radius: 44px;
+    padding: 15px;
+  }
+}
+
+@media (min-width: 768px) {
+  .phone-mockup {
+    max-width: 300px;
+    border-radius: 48px;
+    padding: 16px;
+  }
+}
+
+/* Simplified notch - smaller and cleaner */
+.phone-mockup::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 22px;
+  background: #000;
+  border-radius: 0 0 16px 16px;
+  z-index: 10;
+  box-shadow: inset 0 -2px 4px rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 640px) {
+  .phone-mockup::before {
+    width: 110px;
+    height: 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .phone-mockup::before {
+    width: 120px;
+    height: 26px;
+    border-radius: 0 0 18px 18px;
+  }
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 32px;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+
+@media (min-width: 640px) {
+  .phone-screen {
+    border-radius: 35px;
+  }
+}
+
+@media (min-width: 768px) {
+  .phone-screen {
+    border-radius: 38px;
+  }
+}
+
+/* Star Rating */
+.star-rating {
+  color: #fbbf24;
+}
+
+/* Horizontal Video Mockup - For landscape videos */
+.horizontal-mockup {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(145deg, #1a1a1a 0%, #000000 100%);
+  border-radius: 24px;
+  padding: 12px;
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1),
+    inset 0 2px 4px rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .horizontal-mockup {
+    max-width: 700px;
+    border-radius: 28px;
+    padding: 14px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .horizontal-mockup {
+    max-width: 800px;
+    border-radius: 32px;
+    padding: 16px;
+  }
+}
+
+.horizontal-screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+
+@media (min-width: 768px) {
+  .horizontal-screen {
+    border-radius: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .horizontal-screen {
+    border-radius: 24px;
+  }
+}
+
+/* Section Divider */
+.section-divider {
+  width: 100%;
+  max-width: 600px;
+  height: 2px;
+  background: #000;
+  margin: 0 auto;
+}
+
+/* Play Button Overlay */
+.play-button-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.play-button-overlay:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.play-button-overlay::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 20px solid #000;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  margin-left: 4px;
 }

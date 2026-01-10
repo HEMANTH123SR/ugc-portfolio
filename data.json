@@ -1,0 +1,192 @@
+{
+  "profile": {
+    "name": "𝐕𝐈𝐒𝐇𝐀𝐋 𝐆𝐔𝐏𝐓𝐀",
+    "title": "BENGALURU UGC CREATOR",
+    "location": "Bengaluru, India",
+    "image": "/profile.png",
+    "bio": [
+      "Brand Storytelling and Event Storytelling",
+      "Lifestyle & Ambience Films",
+      "Social Media Content (Reels & Shorts)"
+    ],
+    "email": "vishalkumargupta.8792@gmail.com",
+    "social": {
+      "email": "mailto:vishalkumargupta.8792@gmail.com",
+      "instagram": "https://www.instagram.com/vishalkumargupta.007",
+      "linkedin": "https://www.linkedin.com/in/vishal-gupta-680a4434a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+    },
+    "cta": {
+      "primary": {
+        "text": "DISCOVERY CALL",
+        "link": "#contact"
+      },
+      "secondary": {
+        "text": "Email me",
+        "link": "mailto:vishalkumargupta.8792@gmail.com"
+      }
+    }
+  },
+  "brands": {
+    "title": "TRUSTED BY OVER 20+ BRANDS",
+    "logos": [
+      { "name": "HABROZ", "image": "/brands/1.png" },
+      { "name": "ADYNAMICS", "image": "/brands/2.png" },
+      {
+        "name": "TRIBAL",
+        "image": "/brands/3.png"
+      },
+      {
+        "name": "COSPLAY",
+        "image": "/brands/4.png"
+      },
+      {
+        "name": "SWAY SOCIETY",
+        "image": "/brands/5.png"
+      },
+      {
+        "name": "CAFE...",
+        "image": "/brands/6.png"
+      },{
+        "name": "KANCHI SILKS",
+        "image": "/brands/7.png"
+      },{
+        "name": "CHAI & CHILL",
+        "image": "/brands/8.png"
+      },{
+        "name": "CARBON INDIA",
+        "image": "/brands/9.png"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "WHAT MY CLIENTS SAY ABOUT ME",
+    "reviews": [
+    {
+      "name": "Shivani",
+      "company": "Tribal Brew Coffee",
+      "rating": 5,
+      "text": "Vishal, you were amazing to work with! I genuinely loved the content you created for Tribal Brew Coffee. The visuals, storytelling, and overall execution were top-notch. The collaboration was smooth, and I truly appreciated your professionalism and creativity. Would definitely love to work together again."
+    },
+    {
+      "name": "Manish Jain",
+      "company": "Raja Tea",
+      "rating": 5,
+      "text": "Vishal did an excellent job with the edits for Raja Tea. His attention to detail and understanding of brand aesthetics really stood out. The final output exceeded expectations, and his communication throughout the process made everything seamless. Highly recommend his work."
+    },
+    {
+      "name": "Team Habroz",
+      "company": "Habroz Apparel",
+      "rating": 5,
+      "text": "We loved working with Vishal. He was creative, flexible, and very easy to collaborate with. He understood our brand vibe perfectly and delivered high-quality content that aligned well with our vision."
+    }
+  ]  },
+  "videoExamples": {
+    "title": "VIDEO EXAMPLES",
+    "categories": [
+      {
+        "name": "BRAND STORYTELLING",
+        "videos": [
+          {
+            "title": "brand storytelling 1",
+            "video": "/videos/2.mp4",
+            "thumbnail": "/thumbnails/1.png"
+          },
+          {
+            "title": "brand storytelling 3",
+            "video": "/videos/3.mp4",
+            "thumbnail": "/thumbnails/2.png"
+          }
+      
+        ]
+      },
+             {
+        "name": "LIFE STYLE",
+        "videos": [
+         {
+            "title": "brand storytelling 4",
+            "video": "/videos/4.mp4",
+            "thumbnail": "/thumbnails/3.png"
+          },
+          {
+            "title": "brand storytelling 5",
+            "video": "/videos/5.mp4",
+            "thumbnail": "/thumbnails/4.png"
+          }]             
+      },
+      {
+        "name": "FOOD & BEVERAGE",
+        "videos": [
+                  {
+            "title": "brand storytelling 6",
+            "video": "/videos/6.mp4",
+            "thumbnail": "/thumbnails/5.png"
+          },
+         {
+            "title":"brand storytelling 10",
+            "video":"/videos/10.mp4",
+            "thumbnail": "/thumbnails/9.png"
+          }]
+             
+      },
+       {
+        "name": "EVENTS & FILMS",
+        "videos": [
+           {
+            "title":"brand storytelling 7",
+            "video":"/videos/7.mp4",
+            "thumbnail": "/thumbnails/6.png"
+          },
+          {
+            "title":"brand storytelling 11",
+            "video":"/videos/11.mp4",
+            "thumbnail": "/thumbnails/10.png"
+          }
+             ]
+             
+      },
+      {
+        "name": "AMBIENCE FILMS",
+        "videos": [
+          {
+            "title":"brand storytelling 8",
+            "video":"/videos/8.mp4",
+            "thumbnail": "/thumbnails/7.png"
+          },
+          {
+            "title":"brand storytelling 9",
+            "video":"/videos/9.mp4",
+            "thumbnail": "/thumbnails/8.png",
+            "rotateVertical": true
+          }
+             ]
+             
+      }
+    ]
+  },
+  "services": {
+    "title": "MY SERVICES",
+    "subtitle": "$ RATES ARE AVAILABLE UPON REQUEST $",
+    "items": [
+      {
+        "name": "RESEARCH",
+        "image": "/services/research.jpg"
+      },
+      {
+        "name": "SCRIPT WRITING",
+        "image": "/services/scriptwriting.jpg"
+      },
+      {
+        "name": "FILMING",
+        "image": "/services/filming.jpg"
+      },
+      {
+        "name": "COMPLETE EDITING",
+        "image": "/services/editing.jpg"
+      }
+    ]
+  },
+  "footer": {
+    "title": "LET'S WORK TOGETHER!",
+    "image": "/profile.png"
+  }
+}
