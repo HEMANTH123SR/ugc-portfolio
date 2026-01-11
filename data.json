@@ -29,7 +29,7 @@
   "brands": {
     "title": "TRUSTED BY OVER 20+ BRANDS",
     "logos": [
-      { "name": "HABROZ", "image": "" },
+      { "name": "HABROZ", "image": "/brands/1.png" },
       { "name": "ADYNAMICS", "image": "/brands/2.png" },
       {
         "name": "TRIBAL",
@@ -88,12 +88,12 @@
         "videos": [
           {
             "title": "brand storytelling 1",
-            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b68d0028a8ecbadb/preview?project=6963aa8800021ed2c7f9",
+            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b68d0028a8ecbadb/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/1.png"
           },
           {
             "title": "brand storytelling 3",
-            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6ac000bdb5c2a7a/preview?project=6963aa8800021ed2c7f9",
+            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6ac000bdb5c2a7a/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/2.png"
           }
       
@@ -104,12 +104,12 @@
         "videos": [
          {
             "title": "brand storytelling 4",
-            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6b300309c585145/preview?project=6963aa8800021ed2c7f9",
+            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6b300309c585145/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/3.png"
           },
           {
             "title": "brand storytelling 5",
-            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6ba001fe4dca6fc/preview?project=6963aa8800021ed2c7f9",
+            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6ba001fe4dca6fc/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/4.png"
           }]             
       },
@@ -118,12 +118,12 @@
         "videos": [
                   {
             "title": "brand storytelling 6",
-            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6c5000310f8375b/preview?project=6963aa8800021ed2c7f9",
+            "video": "https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6c5000310f8375b/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/5.png"
           },
          {
             "title":"brand storytelling 10",
-            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b717000a50540055/preview?project=6963aa8800021ed2c7f9",
+            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b717000a50540055/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/9.png"
           }]
              
@@ -133,12 +133,12 @@
         "videos": [
            {
             "title":"brand storytelling 7",
-            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6cf002cb635979f/preview?project=6963aa8800021ed2c7f9",
+            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6cf002cb635979f/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/6.png"
           },
           {
             "title":"brand storytelling 11",
-            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963bacf001820b45633/preview?project=6963aa8800021ed2c7f9",
+            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963bacf001820b45633/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/10.png"
           }
              ]
@@ -149,12 +149,12 @@
         "videos": [
           {
             "title":"brand storytelling 8",
-            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6e00014e65b5778/preview?project=6963aa8800021ed2c7f9",
+            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b6e00014e65b5778/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/7.png"
           },
           {
             "title":"brand storytelling 9",
-            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b707003c3e206043/preview?project=6963aa8800021ed2c7f9",
+            "video":"https://fra.cloud.appwrite.io/v1/storage/buckets/6963aadb0036101c548a/files/6963b707003c3e206043/view?project=6963aa8800021ed2c7f9",
             "thumbnail": "/thumbnails/8.png",
             "rotateVertical": true
           }
